@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "A Lie Gets Halfway Around The World Before The Truth Has A Chance To Get Its Pants On." — *Winston Churchill*
+> "We will be remembered only if we give to our younger generation a prosperous and safe India, resulting out of economic prosperity coupled with civilizational heritage." — *Abdul Kalam*
 <!-- QUOTE_END -->
