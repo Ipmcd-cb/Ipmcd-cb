@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "We will be remembered only if we give to our younger generation a prosperous and safe India, resulting out of economic prosperity coupled with civilizational heritage." — *Abdul Kalam*
+> "Your body is sacred. You're far more precious than diamonds and pearls, and you should be covered too." — *Muhammad Ali*
 <!-- QUOTE_END -->
