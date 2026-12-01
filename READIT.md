@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "Your body is sacred. You're far more precious than diamonds and pearls, and you should be covered too." — *Muhammad Ali*
+> "Reciter and listener of the Qur'an are alike in prize and reward." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
