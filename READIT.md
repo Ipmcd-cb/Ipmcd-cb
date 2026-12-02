@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "Reciter and listener of the Qur'an are alike in prize and reward." — *Ali ibn Abi Talib (R.A)*
+> "If you want to shine like the sun, first burn like the sun." — *Abdul Kalam*
 <!-- QUOTE_END -->
