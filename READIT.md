@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "If you want to shine like the sun, first burn like the sun." — *Abdul Kalam*
+> "Morality Is The Herd-Instinct In The Individual." — *Friedrich Nietzsche*
 <!-- QUOTE_END -->
