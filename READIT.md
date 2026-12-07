@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "Divine Life Is In Touch With The Whole Universe On The Analogy Of The Soul'S Contact With The Body." — *Muhammed Iqbal*
+> "To Be A Christian Means To Forgive The Inexcusable Because God Has Forgiven The Inexcusable In You." — *C. S. Lewis*
 <!-- QUOTE_END -->
