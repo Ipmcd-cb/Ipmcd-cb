@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "To Be A Christian Means To Forgive The Inexcusable Because God Has Forgiven The Inexcusable In You." — *C. S. Lewis*
+> "Like Getting Into A Bleeding Competition With A Blood Bank." — *Richard Branson*
 <!-- QUOTE_END -->
