@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "Like Getting Into A Bleeding Competition With A Blood Bank." — *Richard Branson*
+> "What comes, will go. What is found, will be lost again. But what you are is beyond coming and going and beyond description." — *Rumi*
 <!-- QUOTE_END -->
