@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "It Is Very Dangerous To Have Your Self-Worth Riding On Your Results As An Athlete." — *Jim Courier*
+> "No Part Of The Education Of A Politician Is More Indispensable Than The Fighting Of Elections." — *Winston Churchill*
 <!-- QUOTE_END -->
