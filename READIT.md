@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "No Part Of The Education Of A Politician Is More Indispensable Than The Fighting Of Elections." — *Winston Churchill*
+> "To the people that have said I'm too small, I'm not fast enough, I don't have what it takes, I'm not strong enough. THANK YOU." — *Muhammad Ali*
 <!-- QUOTE_END -->
