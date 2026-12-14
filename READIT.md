@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "To the people that have said I'm too small, I'm not fast enough, I don't have what it takes, I'm not strong enough. THANK YOU." — *Muhammad Ali*
+> "The Truth. It Is A Beautiful And Terrible Thing, And Must Therefore Be Treated With Great Caution." — *J. K. Rowling*
 <!-- QUOTE_END -->
