@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "Once your mind stretches to a new level it never goes back to its original dimension." — *Abdul Kalam*
+> "I was saying “I'm the greatest” long before I believed it." — *Muhammad Ali*
 <!-- QUOTE_END -->
