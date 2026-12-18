@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "I was saying “I'm the greatest” long before I believed it." — *Muhammad Ali*
+> "Open your Eyes, for this World is only a Dream." — *Rumi*
 <!-- QUOTE_END -->
