@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "I'Ve Learned That People Will Forget What You Said, People Will Forget What You Did, But People Will Never Forget How You Made Them Feel." — *Maya Angelou*
+> "It Has Become Appallingly Obvious That Our Technology Has Exceeded Our Humanity." — *Albert Einstein*
 <!-- QUOTE_END -->
