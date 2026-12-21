@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "It Has Become Appallingly Obvious That Our Technology Has Exceeded Our Humanity." — *Albert Einstein*
+> "He That Can Have Patience Can Have What He Will." — *Benjamin Franklin*
 <!-- QUOTE_END -->
