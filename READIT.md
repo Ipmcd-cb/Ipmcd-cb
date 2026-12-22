@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "He That Can Have Patience Can Have What He Will." — *Benjamin Franklin*
+> "The Law Is Reason, Free From Passion." — *Aristotle*
 <!-- QUOTE_END -->
