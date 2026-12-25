@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "Love Is Blind; Friendship Closes Its Eyes." — *Friedrich Nietzsche*
+> "A Penny Saved Is A Penny Earned." — *Benjamin Franklin*
 <!-- QUOTE_END -->
