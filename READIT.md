@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "A Penny Saved Is A Penny Earned." — *Benjamin Franklin*
+> "Everything That We See Is A Shadow Cast By That Which We Do Not See." — *Martin Luther King, Jr.*
 <!-- QUOTE_END -->
