@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "All Credibility, All Good Conscience, All Evidence Of Truth Come Only From The Senses." — *Friedrich Nietzsche*
+> "Every Aspect Of Western Culture Needs A New Code Of Ethics - A Rational Ethics - As A Precondition Of Rebirth." — *Ayn Rand*
 <!-- QUOTE_END -->
