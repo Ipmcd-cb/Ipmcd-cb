@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "Every Aspect Of Western Culture Needs A New Code Of Ethics - A Rational Ethics - As A Precondition Of Rebirth." — *Ayn Rand*
+> "My worthiness is all my doubt His Merit- all my fear- Contrasting which my quality Does however appear." — *Abdul Kalam*
 <!-- QUOTE_END -->
