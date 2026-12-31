@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "My worthiness is all my doubt His Merit- all my fear- Contrasting which my quality Does however appear." — *Abdul Kalam*
+> "Life Doesn'T Run Away From Nobody. Life Runs At People." — *Joe Frazier*
 <!-- QUOTE_END -->
