@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "Life Doesn'T Run Away From Nobody. Life Runs At People." — *Joe Frazier*
+> "I Put My Heart And My Soul Into My Work, And Have Lost My Mind In The Process." — *Vincent Van Gogh*
 <!-- QUOTE_END -->
