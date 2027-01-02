@@ -1,4 +1,4 @@
  ### Daily Tech Quote
 <!-- QUOTE_START -->
-> "I Put My Heart And My Soul Into My Work, And Have Lost My Mind In The Process." — *Vincent Van Gogh*
+> "The Truth. It Is A Beautiful And Terrible Thing, And Must Therefore Be Treated With Great Caution." — *J. K. Rowling*
 <!-- QUOTE_END -->
